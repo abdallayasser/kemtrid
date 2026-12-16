@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="Kemtrid">
+  <rect width="64" height="64" fill="#08080A" />
+  <rect x="3.5" y="3.5" width="57" height="57" stroke="#232429" stroke-width="1" />
+  <line x1="32" y1="4" x2="32" y2="10" stroke="#232429" stroke-width="1" />
+  <line x1="32" y1="54" x2="32" y2="60" stroke="#232429" stroke-width="1" />
+  <g transform="translate(8, 13) scale(0.76)">
+    <polygon points="4,40 30,4 28,40" fill="#F3F0E8" />
+    <polygon points="33,4 46,19 33,27 38,16" fill="#F3F0E8" />
+    <polygon points="47.5,21 56,30 37,29" fill="#C8A464" />
+    <polygon points="33,31 59.5,38 59.5,40 40,40" fill="#F3F0E8" />
+  </g>
+</svg>

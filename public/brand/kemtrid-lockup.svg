@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 44" width="248" height="44" fill="none" role="img" aria-label="Kemtrid">
+  <!-- Pyramid-K geometric mark -->
+  <g transform="translate(0, 2)">
+    <polygon points="2,38 26,4 24,38" fill="#F3F0E8" />
+    <polygon points="29,4 41,18 29,25.5 33.5,15.5" fill="#F3F0E8" />
+    <polygon points="42.5,20 50.5,28.5 32.5,27.5" fill="#C8A464" />
+    <polygon points="29,29.5 54,36 54,38 35.5,38" fill="#F3F0E8" />
+  </g>
+  <!-- Architectural hairlines separator -->
+  <line x1="68" y1="8" x2="68" y2="36" stroke="#232429" stroke-width="1" />
+  <!-- Wide-tracked geometric wordmark -->
+  <text
+    x="82"
+    y="29"
+    fill="#F3F0E8"
+    font-family="'Space Grotesk', 'Syne', ui-sans-serif, system-ui, sans-serif"
+    font-size="21"
+    font-weight="600"
+    letter-spacing="0.24em"
+  >KEMTRID</text>
+</svg>

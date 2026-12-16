@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 44" width="64" height="44" fill="none" role="img" aria-label="Kemtrid Pyramid-K Mark">
+  <!-- Left monolithic pyramid wing -->
+  <polygon points="4,40 30,4 28,40" fill="#F3F0E8" />
+  <!-- Right upper K-chevron facet -->
+  <polygon points="33,4 46,19 33,27 38,16" fill="#F3F0E8" />
+  <!-- Right middle keystone shard (subtle burnished brass accent) -->
+  <polygon points="47.5,21 56,30 37,29" fill="#C8A464" />
+  <!-- Right lower K-leg facet -->
+  <polygon points="33,31 59.5,38 59.5,40 40,40" fill="#F3F0E8" />
+</svg>

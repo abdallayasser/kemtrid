@@ -1,0 +1,50 @@
+:root {
+  /* Core Palette — Obsidian Basalt, Silt, Alabaster, Burnished Brass */
+  --bg-obsidian: #08080a;
+  --bg-silt: #111215;
+  --bg-silt-elevated: #17181d;
+  --border-grid: #232429;
+  --border-grid-strong: #34363f;
+
+  --text-alabaster: #f3f0e8;
+  --text-limestone: #8e8d8a;
+  --text-muted: #656563;
+
+  --accent-brass: #c8a464;
+  --accent-brass-dim: rgba(200, 164, 100, 0.14);
+  --accent-brass-line: rgba(200, 164, 100, 0.35);
+
+  /* Telemetry Semantic Accents */
+  --status-legacy: #a85751;
+  --status-optimal: #6b9e78;
+
+  /* Pointer Optical Coordinates (updated via rAF outside React) */
+  --pointer-x: -999px;
+  --pointer-y: -999px;
+
+  /* Architectural Grid & Motion Curves */
+  --grid-max-width: 1440px;
+  --header-height: 64px;
+  --ease-architectural: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-snap: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 320ms;
+  --duration-slow: 600ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+    --duration-slow: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

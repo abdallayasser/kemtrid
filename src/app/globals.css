@@ -1,0 +1,121 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-obsidian: var(--bg-obsidian);
+  --color-silt: var(--bg-silt);
+  --color-silt-elevated: var(--bg-silt-elevated);
+  --color-grid: var(--border-grid);
+  --color-grid-strong: var(--border-grid-strong);
+  --color-alabaster: var(--text-alabaster);
+  --color-limestone: var(--text-limestone);
+  --color-brass: var(--accent-brass);
+  --color-legacy: var(--status-legacy);
+  --color-optimal: var(--status-optimal);
+
+  --font-display: var(--font-space-grotesk), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--text-alabaster);
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-alabaster);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+}
+
+.hairline-border {
+  border-color: var(--border-grid);
+}
+
+.tabular-nums-strict {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1, "zero" 1;
+}
+
+/* Machined-metal 1px pointer-reactive brushed-brass border spotlight */
+.optical-border-card {
+  position: relative;
+  --card-x: -999px;
+  --card-y: -999px;
+}
+
+.optical-border-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  padding: 1px;
+  background: radial-gradient(
+    220px circle at var(--card-x) var(--card-y),
+    rgba(200, 164, 100, 0.35),
+    transparent 72%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  mask-composite: exclude;
+  z-index: 20;
+}
+
+/* Corner crosshair raking brass illumination (updated by OpticalGridEngine) */
+.optical-crosshair {
+  transition: color 180ms ease, text-shadow 180ms ease;
+}
+
+.optical-crosshair[data-lit="true"] {
+  color: var(--accent-brass);
+  text-shadow: 0 0 12px rgba(200, 164, 100, 0.4);
+}
+
+/* Subtle optical brass sheen on italic Instrument Serif focal words */
+.text-brass-sheen {
+  background: linear-gradient(
+    112deg,
+    #b7904e 0%,
+    #e5c98f 38%,
+    #c8a464 62%,
+    #f3e2bc 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Blueprint X-Ray Mode utilities */
+.blueprint-only {
+  display: none;
+}
+
+[data-mode="blueprint"] .blueprint-only {
+  display: inline-flex;
+}
+
+[data-mode="blueprint"] .blueprint-outline {
+  outline: 1px dashed rgba(200, 164, 100, 0.25);
+  outline-offset: -1px;
+}
+
+/* Focus visibility — burnished brass ring */
+:focus-visible {
+  outline: 1.5px solid var(--accent-brass);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .optical-border-card::after {
+    display: none;
+  }
+}
